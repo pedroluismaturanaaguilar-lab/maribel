@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galaxia Romantica</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+    <section class="intro" id="intro">
+      <div class="intro-box">
+        <p class="kicker">Un universo para ti</p>
+        <h1>Galaxia del Amor</h1>
+        <p class="subtitle">Toca iniciar y entra en una esfera de palabras brillantes.</p>
+        <button class="start-btn" id="startBtn" type="button">Iniciar</button>
+      </div>
+    </section>
+
+    <div class="galaxy" id="galaxy" aria-hidden="true">
+      <div class="sphere" id="sphere"></div>
+    </div>
+
+    <div class="heart-core" aria-hidden="true">
+      <div class="heart">&hearts;</div>
+    </div>
+
+    <div class="zoom-burst" id="zoomBurst" aria-hidden="true"></div>
+    <div class="open-flash" aria-hidden="true"></div>
+
+    <div class="controls" aria-label="Controles de galaxia">
+      <button class="icon-btn" id="playBtn" type="button" title="Pausar o girar">II</button>
+      <input class="slider" id="zoom" type="range" min="0.55" max="2.85" step="0.01" value="1" aria-label="Acercar palabras">
+      <span class="zoom-label" id="zoomLabel">100%</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
